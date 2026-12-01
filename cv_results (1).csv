@@ -1,0 +1,15 @@
+model,cv_mean,cv_std,time_s
+SVM rbf C=10,0.5929,0.0032,76
+SVM rbf C=30,0.5929,0.0032,77
+SVM rbf C=1,0.587,0.0015,65
+SVM rbf C=10 gamma=0.001,0.574,0.003,65
+SVM rbf C=10 gamma=0.01,0.5576,0.0025,103
+SVM poly C=1,0.5371,0.0061,51
+SVM linear (LinearSVC) C=1,0.5039,0.0046,5
+kNN K=15,0.4789,0.0059,2
+kNN K=11,0.4781,0.0066,2
+Random Forest 200 trees,0.4761,0.0025,87
+kNN K=9,0.4715,0.0059,5
+kNN K=7,0.4692,0.0045,2
+kNN K=5,0.4582,0.0019,2
+kNN K=3,0.4377,0.0046,5
