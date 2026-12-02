@@ -1,0 +1,6 @@
+model,test_acc
+SVM rbf C=10 (PCA) - final,0.615
+SVM poly C=1 (PCA),0.5765
+Random Forest 200 trees (no PCA),0.5258
+kNN K=15 (PCA),0.5058
+SVM linear LinearSVC C=1 (PCA),0.5008
